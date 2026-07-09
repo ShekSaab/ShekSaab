@@ -8,7 +8,7 @@ Former **Civil Engineer** and **Basketball Captain**; I’ve traded managing con
 ### 🛠 Tech Stack
 * **Languages**: Python, Matlab and Sarcasm (for debugging).
 * **Tools**: GitHub, Pandas, NumPy, Statsmodels, Sklearn, Scipy, Seaborn, Matplotlib
-* **Philosophy**: "Mean Reversion" is just a fancy way of saying "What goes up must come down.
+* **Philosophy**: "Mean Reversion" is just a fancy way of saying "What goes up must come down."
 
 ### 📫 How to summon me
 * Connect with me on [LinkedIn](www.linkedin.com/in/abhishek-kumar-singh-951763271)
