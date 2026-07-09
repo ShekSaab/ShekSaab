@@ -4,9 +4,6 @@ I am a **MSc, Financial Engineering student** at the University of Glasgow, spec
 
 Former **Civil Engineer** and **Basketball Captain**; I’ve traded managing construction sites and teammates for managing stochastic processes.
 
-### 🔭 What I’m Brewing
-* **Limit Order Book Simulation**: An Agent-Based Model (ABM) comparing Zero-Intelligence and Behavioural Traders against S&P 500 stylized facts.
-* **Geo-CVaR**: Developing a Geospatial Physical Climate Risk Quantifier.
 
 ### 🛠 Tech Stack
 * **Languages**: Python, Matlab and Sarcasm (for debugging).
